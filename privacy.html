@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy at Slicer</title>
+<meta name="description" content="What Slicer Launcher and Slicer Client store, and which services they contact.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="in"><a class="brand" href="index.html"><img src="img/logo.png" alt="" width="30" height="30">Slicer</a><a href="index.html#download">Download</a></div></header>
+<main class="band"><div class="in"><div class="text">
+<h1>Privacy</h1>
+<p class="dim" style="margin-top:14px">Slicer has no server of its own, no analytics and no ads. What it stores stays on your computer.</p>
+
+<h2>Your Microsoft account</h2>
+<p>You sign in on Microsoft's own page. Slicer never sees your password. It receives sign-in tokens and uses them for three things: to sign you in to Minecraft, to check that your account owns Minecraft: Java Edition, and to get your player name and skin.</p>
+<p>The tokens are kept on your computer, encrypted. On Windows, Windows encrypts them for your user account. On macOS and Linux, Slicer encrypts them with a key in a file that only your user account can read. They are sent only to Microsoft, Xbox Live and the Minecraft services. Signing out in the launcher deletes them. You can also remove Slicer's access in your Microsoft account.</p>
+
+<h2>Services the launcher contacts</h2>
+<ul>
+<li>Microsoft, Xbox Live and Mojang: signing in, and downloading Minecraft and Java</li>
+<li>Fabric, Quilt, NeoForge and Forge: their mod loaders</li>
+<li>Modrinth: searching, installing and updating mods</li>
+<li>A Minecraft server, if you ask for its status</li>
+</ul>
+<p>Like any website, these services see your internet address when files are downloaded. Their own privacy rules apply.</p>
+
+<h2>Claude, Spotify, YouTube and Netflix in the game</h2>
+<p>The mod contacts them only when you open them. Their own pages open in Microsoft Edge or Google Chrome, in separate folders on your PC that hold your sign-ins there. Slicer does not read your passwords.</p>
+<p>If you enter an Anthropic API key or connect a Spotify app of your own, that key is stored as plain text in the mod's settings on your PC and is sent only to that service. Do not share the settings file.</p>
+
+<h2>Deleting everything</h2>
+<p>Uninstalling keeps these folders, because your worlds are there. Delete them to remove everything.</p>
+<ul>
+<li>Windows: <code>%APPDATA%\.slicerclient</code>, and <code>%LOCALAPPDATA%\Slicer Client</code> for the browser folders</li>
+<li>macOS: <code>~/Library/Application Support/Slicer</code></li>
+<li>Linux: <code>~/.local/share/slicer-launcher</code></li>
+</ul>
+
+<h2>Contact</h2>
+<p><a href="mailto:slicercontact@proton.me">slicercontact@proton.me</a></p>
+</div></div></main>
+<footer><div class="in"><strong>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</strong><nav><a href="index.html">Home</a></nav></div></footer>
+</body>
+</html>

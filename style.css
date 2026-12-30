@@ -84,3 +84,4 @@ footer strong{color:var(--ink);font-weight:600}
 @media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}.split.flip>:first-child{order:0}.os{grid-template-columns:minmax(0,1fr)}.list{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}header .hide{display:none}.files div{grid-template-columns:minmax(0,1fr) auto}.files code{grid-column:1/-1}}
 @media(max-width:560px){body{font-size:16px}.list,.steps{grid-template-columns:minmax(0,1fr)}.btn{width:100%;justify-content:center}.hero{background-position:12% 0}header .in{gap:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.btn.soon{opacity:.6;cursor:default}

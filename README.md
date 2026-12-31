@@ -90,6 +90,10 @@ You can change all of them in the menu under **Keybinds**.
 - On Windows, the Spotify, YouTube, Netflix and claude.ai windows need Microsoft Edge or Google Chrome.
 - This repository holds the website and the downloads, not the source code.
 
+## License
+
+**© 2026 Slicer Team. All Rights Reserved.** Slicer is free to download and use, and you may show it in your videos and streams. You may not sell it, upload its files somewhere else, or share changed versions. Please share the link to this page. The full text is in [LICENSE](LICENSE).
+
 ## Contact
 
 Found a bug or have an idea? Write to [slicercontact@proton.me](mailto:slicercontact@proton.me). For a bug, please say which Minecraft version and mod loader you use.

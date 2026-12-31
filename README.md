@@ -10,7 +10,7 @@
 
 [![Watch the trailer](trailer.jpg)](https://slicererer.github.io/slicer-client/#trailer)
 
-*Watch the trailer on the website*
+*Watch the trailer on the website, or [7 Things Your Minecraft Is Missing](https://www.youtube.com/watch?v=1ZIesM_uK2A) on YouTube*
 
 </div>
 

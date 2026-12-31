@@ -36,208 +36,208 @@
                   },
                   {
                       "name":  "slicer-client-1.20.1-fabric-1.0.0.jar",
-                      "size":  463910,
-                      "sha256":  "8FAD5A17CEC7DB8AEE8B48A98BFC40776CF57ED5AED8F51EACF8A43446C9456A"
+                      "size":  467213,
+                      "sha256":  "A97347FC8CC979E1695419CE409DEEC278159906F93FCAC3C78705CAA18AB957"
                   },
                   {
                       "name":  "slicer-client-1.20.2-fabric-1.0.0.jar",
-                      "size":  463957,
-                      "sha256":  "438153877E36509EE55EF1849E8589D0C9C618ACA1A8857F46EC55C1C149D6E4"
+                      "size":  467260,
+                      "sha256":  "FEA735E2A64233DE392C8D3B6980F4B31BD93A84BE080E41B8B1EA32CDC5EC0D"
                   },
                   {
                       "name":  "slicer-client-1.20.2-neoforge-1.0.0.jar",
-                      "size":  460610,
-                      "sha256":  "CD01EFFE41CB603B82D15FBAF31FBE6EAAE701393F5E6D830A24D0D767076195"
+                      "size":  463880,
+                      "sha256":  "714B22E8019ACA74E1EC595490E9278D3E5B62366C1525391904C8081BB9104C"
                   },
                   {
                       "name":  "slicer-client-1.20.4-fabric-1.0.0.jar",
-                      "size":  463964,
-                      "sha256":  "537A7CFCB406938A2BFA4E51A4A81B74C088FE3AEBF2B5CA02CB6FB08A5977EA"
+                      "size":  467267,
+                      "sha256":  "09D1013CD0F745F09390AB901725E4637C92BACCC2096F5D032ACC46C6BE5121"
                   },
                   {
                       "name":  "slicer-client-1.20.4-neoforge-1.0.0.jar",
-                      "size":  460617,
-                      "sha256":  "7469655783057675A130805F99D769905170E768962F8BCC37407B1AA611ED8C"
+                      "size":  463886,
+                      "sha256":  "A5E7816A65E7CA0963C0D162EF7ADBF81E08C61D9FB459CBCF6893951ECAAD8C"
                   },
                   {
                       "name":  "slicer-client-1.20.6-fabric-1.0.0.jar",
-                      "size":  464386,
-                      "sha256":  "FAFBD7E2AE00FE4B33023E912209768A220D914E469D404F61575629DA226583"
+                      "size":  467692,
+                      "sha256":  "0925690905572813FDEA58237C12EB43F7B09358BE8D0262D31C1D505B609292"
                   },
                   {
                       "name":  "slicer-client-1.20.6-forge-1.0.0.jar",
-                      "size":  460364,
-                      "sha256":  "BCB28179AE8DA08ACC065AB1E80B3E409CC0A01C82969F619598FB7506ED0FB8"
+                      "size":  463631,
+                      "sha256":  "8E81D6AE4A11266CC2CEFB3B5BC2171EA6831FB25FFB3D8A18665FF3DEA3D61A"
                   },
                   {
                       "name":  "slicer-client-1.20.6-neoforge-1.0.0.jar",
-                      "size":  460218,
-                      "sha256":  "2A62608C4042D73D792852F5C1EE1DE59E3B5E94D555109C96419F39E7FD278B"
+                      "size":  463489,
+                      "sha256":  "45157C403FE5756FF2593BBFA18F72040AB92A0FF5CC129993A459882CAB8FAE"
                   },
                   {
                       "name":  "slicer-client-1.21.1-fabric-1.0.0.jar",
-                      "size":  464335,
-                      "sha256":  "8007154FFA65E6F5305861A6EB987BFC564C6ECDB840E2040BAB68A8C691D173"
+                      "size":  467639,
+                      "sha256":  "6DE06F683391D9E8F181BC1E597F7879FE84501E3B3B06088910CA50B5B47EF0"
                   },
                   {
                       "name":  "slicer-client-1.21.1-forge-1.0.0.jar",
-                      "size":  460349,
-                      "sha256":  "B4C6A1D8816DB324FB389B56AA49C35E73908D3AF66D0F0FAA574B87FCA04BE4"
+                      "size":  463620,
+                      "sha256":  "FFA67EA74934D9477B2A45544E1BFAE2231FB9CD38F582630D6F0C76A40E6299"
                   },
                   {
                       "name":  "slicer-client-1.21.1-neoforge-1.0.0.jar",
-                      "size":  460218,
-                      "sha256":  "DA9615E6D68DEE8A50BB14E04490B718461A359D0CFDD37C7E035F4208FFA12B"
+                      "size":  463490,
+                      "sha256":  "9E9539C4B3A4C470C519FC3BEA6374B6945661905D132B8654D6EB6ED5E3186B"
                   },
                   {
                       "name":  "slicer-client-1.21.10-fabric-1.0.0.jar",
-                      "size":  466309,
-                      "sha256":  "E754493B37876D18AFC680F1DB14062390E61B415C221FDA500F6DCE345555BB"
+                      "size":  469614,
+                      "sha256":  "AAB4EDC62F4FD9E3222CBBC7F703202112D6AA69CC5A07216B2FCA3110AAC9E9"
                   },
                   {
                       "name":  "slicer-client-1.21.10-forge-1.0.0.jar",
-                      "size":  462457,
-                      "sha256":  "84D0CFAD1CF2D33E3BFA9626055EDC7D25473D22DAE9CBBDCEF84214242758CA"
+                      "size":  465727,
+                      "sha256":  "9772A08179A43962574540E55900974159EEEB49C6A7CC7CCCFE96BFC2D6D0E8"
                   },
                   {
                       "name":  "slicer-client-1.21.10-neoforge-1.0.0.jar",
-                      "size":  462327,
-                      "sha256":  "3413BF128D3ECAFF0F4203EB31E246C306F05AFFBBA50DC61D683B93A7D8D111"
+                      "size":  465599,
+                      "sha256":  "375CE58691B282548C276F0177DCA92A2CEB3FBE8A5E51CF3FB01EA427E41C7D"
                   },
                   {
                       "name":  "slicer-client-1.21.11-fabric-1.0.0.jar",
-                      "size":  467210,
-                      "sha256":  "9B6E630D4FF3EAC9FC84054F9B17F8745F9E80CAA69431A98695D6C7D065D198"
+                      "size":  470516,
+                      "sha256":  "91256BC48DA7F6A0DF03CA43CDC2B7A375DCF5B26B1D75DA1729C17A8282B371"
                   },
                   {
                       "name":  "slicer-client-1.21.11-forge-1.0.0.jar",
-                      "size":  463356,
-                      "sha256":  "4903493932F7AF73F40070E64E2A47112B9AC397E8E979983B8F5FBC49D48679"
+                      "size":  466627,
+                      "sha256":  "CEC622C27BEEEFB1C0A473EF63601E72E6B1867D5CC2FBEFBBB9EB3E168F587D"
                   },
                   {
                       "name":  "slicer-client-1.21.11-neoforge-1.0.0.jar",
-                      "size":  463225,
-                      "sha256":  "4E42C3DDBCF870EC2FC56C517DB7417C48D0D34CC902F271913CC78B89B73A48"
+                      "size":  466497,
+                      "sha256":  "45AF99B44D08CE967F60DE23303509687B883AE52997C91B60D2DEEB6EEE277D"
                   },
                   {
                       "name":  "slicer-client-1.21.3-fabric-1.0.0.jar",
-                      "size":  464011,
-                      "sha256":  "B20835DF42BCCADA2D72ECFC2FD14808A2BF008C426D8262A4B8403BF6FDAF4D"
+                      "size":  467315,
+                      "sha256":  "6958824BE5EF612322742A026191A51A8630987C9431E99C9FB556BE862AAB56"
                   },
                   {
                       "name":  "slicer-client-1.21.3-forge-1.0.0.jar",
-                      "size":  459982,
-                      "sha256":  "A6CCF5F4557C7454F573F2031777FCAC4607932BCCA0B178E5F337582D08B84A"
+                      "size":  463253,
+                      "sha256":  "C377AEE5250F5D7985D238E5CA9A69C3469461CB68049887D3958F5C5795BFA9"
                   },
                   {
                       "name":  "slicer-client-1.21.3-neoforge-1.0.0.jar",
-                      "size":  459852,
-                      "sha256":  "EF293585BE516C01A82A433094FDC919DD0C16C71A9CE348C2915210722B3B6C"
+                      "size":  463124,
+                      "sha256":  "D9665AED31D31E15B7A0DF7F39802C7FFE355EA1CE035C36834860238C9D82DC"
                   },
                   {
                       "name":  "slicer-client-1.21.4-fabric-1.0.0.jar",
-                      "size":  463961,
-                      "sha256":  "9C3F0CAAFCF2A511116A4073771666FB7EF7A6F4B8AA9E8C22E56E1AB0399FCB"
+                      "size":  467266,
+                      "sha256":  "2AF4500A5B4D925BDC8EE83CB6B3EA8924AC08A64941C7D65EE28BA331132923"
                   },
                   {
                       "name":  "slicer-client-1.21.4-forge-1.0.0.jar",
-                      "size":  459936,
-                      "sha256":  "48FC10247CC13A4725BBF83AAC9931B4FBC3142E4B6AD4E01455ECE26C8BED2D"
+                      "size":  463207,
+                      "sha256":  "A8D7B988F5D94363C4E135F21B8528ECAE2172DB488BF11D4BF24BB23810852F"
                   },
                   {
                       "name":  "slicer-client-1.21.4-neoforge-1.0.0.jar",
-                      "size":  459806,
-                      "sha256":  "32F810AC4D944441CD2E1586DA041D66B57338F3B23E9497BA02801805EAB2C1"
+                      "size":  463078,
+                      "sha256":  "18F56485CAC1330980698227D7F73805CD096F0C1B79FBD105BD38A3DB0CF9DA"
                   },
                   {
                       "name":  "slicer-client-1.21.5-fabric-1.0.0.jar",
-                      "size":  464140,
-                      "sha256":  "34F2BCAD530866D7828C9575BB94C42A74D4890A797891B2EAE52C4E245E5465"
+                      "size":  467445,
+                      "sha256":  "D9266B4381CA54C696B88D3ABBAA6DD37D4935E514DA06029CF77F6140B7DF17"
                   },
                   {
                       "name":  "slicer-client-1.21.5-forge-1.0.0.jar",
-                      "size":  460107,
-                      "sha256":  "0D486BF2326C9EF7F0A03D544568327EF52B1441165C27F772F268D8DCB9047D"
+                      "size":  463378,
+                      "sha256":  "AA3DA4D4FC5C9C8D23310D104B7D68EFE2D40B40F89EEA19BBDE2FA5E786B70A"
                   },
                   {
                       "name":  "slicer-client-1.21.5-neoforge-1.0.0.jar",
-                      "size":  459979,
-                      "sha256":  "F984242C0B7827931A740339AB915A0710F3C63BDD4869FC74E9C718B1977BAC"
+                      "size":  463251,
+                      "sha256":  "FBD799C966F2F30943F2866AAAC447B356415400DEBDAE77BEDB70D4C494841E"
                   },
                   {
                       "name":  "slicer-client-1.21.8-fabric-1.0.0.jar",
-                      "size":  465417,
-                      "sha256":  "D5A6BAD70E0D56F1CA2F958988163ACB0DCA45164ED8DC707F0420A9DCC7BC6F"
+                      "size":  468723,
+                      "sha256":  "989FEF6851F2C9CB539B0FFE475F40D30A2991D77F521CC2DF00D052D431F034"
                   },
                   {
                       "name":  "slicer-client-1.21.8-forge-1.0.0.jar",
-                      "size":  461440,
-                      "sha256":  "D3D6CC120DAA02CB0EBEE25F84B6F8BD5FC62EF5EBDE48816AA2C3041E1CCEAE"
+                      "size":  464711,
+                      "sha256":  "3B72B50B982A90009997BE109E0C49A687F8FBB0F610C4562ED1E222204456DB"
                   },
                   {
                       "name":  "slicer-client-1.21.8-neoforge-1.0.0.jar",
-                      "size":  461310,
-                      "sha256":  "EE3BA9EE8668FD6DD67A7BBBBB66F38BBEAE24BBB562BAF1CA1B40EDC052194A"
+                      "size":  464582,
+                      "sha256":  "AFF2C78A30425A0C89CA31640C8B915B4E10CD484ACFCC6DCBF111929B6D5FF7"
                   },
                   {
                       "name":  "slicer-client-26.1.2-fabric-1.0.0.jar",
-                      "size":  466112,
-                      "sha256":  "7D274D2D76B7079EE9E92500BAFDE79FE862BEC7D485681AB613D64BACD48879"
+                      "size":  469393,
+                      "sha256":  "BEC93EEBD3CAAC41DA638C022D56678D10E05A93413C683538FB832D15A70F5F"
                   },
                   {
                       "name":  "slicer-client-26.1.2-forge-1.0.0.jar",
-                      "size":  464071,
-                      "sha256":  "8C757E0CB17DCD7451E4ED44E11D2C27772B18B84D4B63A7114ED3EA4C552684"
+                      "size":  467334,
+                      "sha256":  "B9BA8E5BFF3CE965763F12F6EDCB087E611DFC39B825F7E41520464FCEAEEB46"
                   },
                   {
                       "name":  "slicer-client-26.1.2-neoforge-1.0.0.jar",
-                      "size":  463940,
-                      "sha256":  "1B299AC74AB9287062D58B7DF706DCB2AC06199BB2CE6E62F8ECDC9AF3520C3B"
+                      "size":  467206,
+                      "sha256":  "C383579733C8ED5E472886AA74F51672B77CE09483BF8861A91C7DE2E63B686C"
                   },
                   {
                       "name":  "slicer-client-26.2-fabric-1.0.0.jar",
-                      "size":  466552,
-                      "sha256":  "D71E193A7AB92209694D9DB394E5E4C479619B779F4BD5758C11FBE4E9507B96"
+                      "size":  469833,
+                      "sha256":  "380F2A96D402B6BDDE962516F0DE002B8C2A677844DD95B4F5673E9A93E466DF"
                   },
                   {
                       "name":  "slicer-client-26.2-forge-1.0.0.jar",
-                      "size":  464506,
-                      "sha256":  "AD6AF0B5E8EEB85319ACF0A9C59A1796D2EDFD32356D880516B13F61C23D4230"
+                      "size":  467769,
+                      "sha256":  "A82FFDAD178E0D5A29322D7DAD393479249FD17E74C4DC3F2A185D48E50D363E"
                   },
                   {
                       "name":  "slicer-client-26.2-neoforge-1.0.0.jar",
-                      "size":  464378,
-                      "sha256":  "8CF2C7550A945CBE64FD55B8627F10F9262B294EFC062DF53B6C2E8C092A5B45"
+                      "size":  467643,
+                      "sha256":  "CF121FCDECC061F0FC490D95F786546E77E5A36D16E9568EA3BD751269996746"
                   },
                   {
                       "name":  "slicer-client-26.3-fabric-1.0.0.jar",
-                      "size":  466703,
-                      "sha256":  "F74AEA3CCAB3E6046E822B5DD3A43376F92A1939D4BA5514BC2B914E348DED47"
+                      "size":  469983,
+                      "sha256":  "F4FB9321E729302A53A8EBCBE298CCC0D936AA8982D545CB2C116BDCF5FF34DA"
                   },
                   {
                       "name":  "slicer-client-26.3-forge-1.0.0.jar",
-                      "size":  464655,
-                      "sha256":  "DF567977F217B8D2BDD92E75C3A6D3DFFF085835F62B4521FABAF7A70A7E9FCB"
+                      "size":  467919,
+                      "sha256":  "3768FE122609383450988406C406C7C76F346197C0C91C93CFAF11872ECE2EE2"
                   },
                   {
                       "name":  "slicer-client-26.3-neoforge-1.0.0.jar",
-                      "size":  464527,
-                      "sha256":  "BDD03B83DCA16B8B89E0E2FEF2F0BAEF1D604707D29379B2B4688C4CCCA530D9"
+                      "size":  467792,
+                      "sha256":  "BE6F77150BA18C6BCD1319F9440D369A958675B1D9A1C4D1578A4CA0ADE0DDC4"
                   },
                   {
                       "name":  "slicer-client-26.4.1-fabric-1.0.0.jar",
-                      "size":  466818,
-                      "sha256":  "3A29FF6246B263ECA8A887D5F8A8D51AB07016EBAC1C6F54FBE16382AA0FFEA2"
+                      "size":  470098,
+                      "sha256":  "E725004ECD096DD16BE8124CCBF3513A656650A79CC34F003EBF2086F82833E9"
                   },
                   {
                       "name":  "slicer-client-26.4.1-forge-1.0.0.jar",
-                      "size":  464772,
-                      "sha256":  "59C26497F3CBF97A1CDF03852F8F5B40F9E5339329DDCB8B0C8E3C1AF0C61079"
+                      "size":  468036,
+                      "sha256":  "6678387EDF0588FC047EE5A734FA7E8443F6C988B2DBA833BEFF24911EC98DAA"
                   },
                   {
                       "name":  "slicer-client-26.4.1-neoforge-1.0.0.jar",
-                      "size":  464644,
-                      "sha256":  "C2AB3BDB36629D267866EAC62DA4BA4FFA8B225C6F803F02FDA31B728975031E"
+                      "size":  467909,
+                      "sha256":  "9826D0D53EB6463FEC31E224C2D6E497F6C0B42E471F52FA09CD2540F87FB6EE"
                   }
               ]
 }

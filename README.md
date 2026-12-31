@@ -16,8 +16,6 @@
 
 > [!NOTE]
 > **Slicer is in development.** You cannot play straight from the launcher yet, because Mojang still has to approve Slicer for Minecraft sign-in. Until then you can set everything up in the launcher, and use the mod with the official launcher.
->
-> **macOS and Linux are coming soon.** The Windows installer and the mod files are ready.
 
 ## What it does
 
@@ -51,6 +49,23 @@
 2. Open it and select **Install**. You do not need to be an administrator.
 
 If Windows says "Windows protected your PC", select **More info**, then **Run anyway**. Slicer has no paid code signing certificate. The [website](https://slicererer.github.io/slicer-client/#download) lists the checksum of the installer, so you can confirm that you have the real file.
+
+### The launcher, on macOS 14 and newer
+
+1. Download the zip for [Apple chips](https://github.com/Slicererer/slicer-client/releases/download/v1.0.0/SlicerLauncher-1.0.0-mac-apple.zip) (M1 and newer) or for [Intel](https://github.com/Slicererer/slicer-client/releases/download/v1.0.0/SlicerLauncher-1.0.0-mac-intel.zip).
+2. Open it and move Slicer to your **Applications** folder.
+3. Run this in Terminal, then open Slicer:
+
+   ```sh
+   xattr -dr com.apple.quarantine /Applications/Slicer.app
+   ```
+
+Without step 3, macOS says that Slicer is damaged. It is not: Slicer is not registered with Apple, and macOS stops such apps. The launcher was tested on a Mac, but playing Minecraft with it was not.
+
+### The launcher, on Linux (64-bit Intel or AMD)
+
+- **Ubuntu, Debian and Mint:** download and open the [.deb file](https://github.com/Slicererer/slicer-client/releases/download/v1.0.0/slicer-launcher_1.0.0_amd64.deb).
+- **Any other Linux:** download the [.run file](https://github.com/Slicererer/slicer-client/releases/download/v1.0.0/SlicerLauncher-1.0.0-linux.run) and start it in a terminal, without sudo: `sh SlicerLauncher-1.0.0-linux.run`
 
 ### Only the mod, with the official launcher
 
@@ -87,7 +102,7 @@ You can change all of them in the menu under **Keybinds**.
 
 - You need your own copy of Minecraft: Java Edition. There is no offline or cracked mode.
 - You sign in to Microsoft, Spotify, YouTube, Netflix and Claude on their own pages. Slicer never sees your passwords. More in [Privacy](https://slicererer.github.io/slicer-client/privacy.html).
-- On Windows, the Spotify, YouTube, Netflix and claude.ai windows need Microsoft Edge or Google Chrome.
+- The Spotify, YouTube, Netflix and claude.ai windows need Microsoft Edge or Google Chrome on Windows, and Chrome, Edge, Brave, Chromium or Firefox on Linux. A Mac needs nothing extra. On macOS and Linux they were tested with a test page only.
 - This repository holds the website and the downloads, not the source code.
 
 ## License

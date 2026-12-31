@@ -30,8 +30,6 @@
   </div>
 </div></section>
 
-<div class="note"><p><strong>macOS and Linux are coming soon.</strong> Their installers and the Windows zip are still being uploaded, so those buttons do not work yet. The Windows installer and the mod files do.</p></div>
-
 <div class="note"><p><strong>Slicer is in development.</strong> Playing from the launcher starts working once Mojang has approved Slicer for Minecraft sign-in. Until then you can set everything up, and use the mod with the official launcher.</p></div>
 
 <section class="band trailer" id="trailer"><div class="in">
@@ -104,7 +102,7 @@
       <p>macOS 14 and newer. Open the zip and move Slicer to your Applications folder.</p>
       <a class="btn" href="https://github.com/Slicererer/slicer-client/releases/download/v1.0.0/SlicerLauncher-1.0.0-mac-apple.zip" download>For Apple chips (M1 and newer)</a>
       <a class="btn two" href="https://github.com/Slicererer/slicer-client/releases/download/v1.0.0/SlicerLauncher-1.0.0-mac-intel.zip" download>For Intel Macs</a>
-      <p class="small">Not tested on a real Mac yet. Slicer is not registered with Apple, so macOS blocks it the first time. Allow it in System Settings, Privacy &amp; Security, Open Anyway. If macOS says it is damaged, run this in Terminal: <code>xattr -dr com.apple.quarantine /Applications/Slicer.app</code></p></div>
+      <p class="small">The first time, macOS says that Slicer is damaged. It is not: Slicer is not registered with Apple, and macOS stops such apps. Check the SHA-256 checksum below if you want to be sure that you have the real file. Then select Cancel, run this in Terminal, and open Slicer again: <code>xattr -dr com.apple.quarantine /Applications/Slicer.app</code> The launcher was tested on a Mac, but playing Minecraft with it was not.</p></div>
     <div id="linux"><h3>Linux</h3>
       <p>64-bit Intel or AMD. For Ubuntu, Debian and Mint, open the .deb file.</p>
       <a class="btn" href="https://github.com/Slicererer/slicer-client/releases/download/v1.0.0/slicer-launcher_1.0.0_amd64.deb" download>Download .deb</a>

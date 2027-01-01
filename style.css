@@ -35,6 +35,8 @@ header a:hover{color:var(--ink)}
 
 .note{background:#2a2110;border-block:1px solid #5a4618;padding:20px max(5vw,18px)}
 .note p{max-width:1180px;margin:0 auto;color:#ffe3a6}
+.note.good{background:#0c2a20;border-color:#1f6b4f}
+.note.good p,.note.good a{color:#b9f5dc}
 
 .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
 .split+.split{margin-top:clamp(56px,8vw,110px)}

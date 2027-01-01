@@ -15,7 +15,7 @@
 </div>
 
 > [!NOTE]
-> **Slicer is in development.** You cannot play straight from the launcher yet, because Mojang still has to approve Slicer for Minecraft sign-in. Until then you can set everything up in the launcher, and use the mod with the official launcher.
+> **Account sign-in works!** You can now sign in to the Slicer Launcher with the Microsoft account that owns your Minecraft: Java Edition. This is brand new, so if something goes wrong, please write to [slicercontact@proton.me](mailto:slicercontact@proton.me). The mod also works with the official launcher.
 
 ## What it does
 
